@@ -1,0 +1,5 @@
+[
+  {"id":"lighting","type":"report","title":"Fictional Lighting Protocol","author":[{"literal":"Example Lab"}],"issued":{"date-parts":[[2024]]},"publisher":"Example Lab"},
+  {"id":"lighting-export","type":"report","title":"Fictional Lighting Protocol","author":[{"literal":"Example Lab"}],"issued":{"date-parts":[[2024]]}},
+  {"id":"calibration","type":"report","title":"Fictional Calibration Record","author":[{"literal":"Example Lab"}],"issued":{"date-parts":[[2025]]},"publisher":"Example Lab"}
+]

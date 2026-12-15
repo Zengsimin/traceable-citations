@@ -1,0 +1,12 @@
+{
+  "case_id":"example",
+  "decisions":[
+    {"canonical":"lighting","aliases":["lighting-export"],"kind":"same_record","source":"本演示生成记录","reason":"lighting-export 是同一自编条目的精简导出。"}
+  ],
+  "anchors":[
+    {"id":"lighting","claim":"示例观测规范要求在固定照明条件下读数。","references":[{"key":"lighting-export","status":"supported","locator":"自编规范第 1 项","reason":"自编规范的第 1 项规定观测前固定照明。"}]},
+    {"id":"calibration","claim":"另一份示例记录公开了读数校准的顺序。","references":[{"key":"calibration","status":"supported","locator":"自编记录的步骤清单","reason":"本例的步骤清单列出校准顺序。"}]},
+    {"id":"lighting-again","claim":"固定照明用于保持观测环境一致。","references":[{"key":"lighting","status":"supported","locator":"自编规范第 1 项","reason":"自编规范说明固定照明用于统一观测条件。"}]},
+    {"id":"unverified-gain","claim":"校准使耗时缩短一半。","references":[{"key":"calibration","status":"uncertain","reason":"示例记录仅说明顺序，没有计时结果。"}]}
+  ]
+}
